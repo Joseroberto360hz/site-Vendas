@@ -1,6 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 const path = require('path');
+require('dotenv').config();
 const sequelize = require('./config/database');
 const Venda = require('./models/Venda');
 const vendaRoutes = require('./routes/vendas');
@@ -8,6 +9,9 @@ const vendaRoutes = require('./routes/vendas');
 const app = express();
 const PORT = process.env.PORT || 3001;
 const HOST = process.env.HOST || '0.0.0.0';
+
+console.log('PORT:', PORT);
+console.log('HOST:', HOST);
 
 // Middleware
 app.use(cors());

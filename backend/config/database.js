@@ -3,7 +3,7 @@ const { Sequelize } = require('sequelize');
 const {
   DB_NAME = 'ranking_vendas',
   DB_USER = 'root',
-  DB_PASSWORD = '',
+  DB_PASSWORD = 'ranking',
   DB_HOST = 'localhost',
   DB_PORT = 3306,
 } = process.env;
